@@ -1,12 +1,12 @@
 {
     "MANUFACTURER": "Google",
-    "MODEL": "Pixel Fold",
-    "FINGERPRINT": "google/felix_beta/felix:17/DP11.261002.005/16594701:user/release-keys",
+    "MODEL": "Pixel 10 Pro Fold",
+    "FINGERPRINT": "google/rango_beta/rango:17/DP11.261030.003/16847878:user/release-keys",
     "BRAND": "google",
-    "PRODUCT": "felix_beta",
-    "DEVICE": "felix",
+    "PRODUCT": "rango_beta",
+    "DEVICE": "rango",
     "VERSION.RELEASE": "17",
-    "ID": "DP11.261002.005",
+    "ID": "DP11.261030.003",
     "VERSION.SECURITY_PATCH": "2026-10-05",
     "VERSION.DEVICE_INITIAL_SDK_INT": "32"
 }

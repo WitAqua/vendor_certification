@@ -1,12 +1,12 @@
 {
     "MANUFACTURER": "Google",
-    "MODEL": "Pixel 10 Pro Fold",
-    "FINGERPRINT": "google/rango_beta/rango:17/DP11.261030.003/16847878:user/release-keys",
+    "MODEL": "Pixel 11",
+    "FINGERPRINT": "google/cubs_beta/cubs:17/DP11.261109.014/17195202:user/release-keys",
     "BRAND": "google",
-    "PRODUCT": "rango_beta",
-    "DEVICE": "rango",
+    "PRODUCT": "cubs_beta",
+    "DEVICE": "cubs",
     "VERSION.RELEASE": "17",
-    "ID": "DP11.261030.003",
-    "VERSION.SECURITY_PATCH": "2026-10-05",
+    "ID": "DP11.261109.014",
+    "VERSION.SECURITY_PATCH": "2026-12-05",
     "VERSION.DEVICE_INITIAL_SDK_INT": "32"
 }
